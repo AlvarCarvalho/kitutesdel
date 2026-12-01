@@ -1,0 +1,23 @@
+import "./Header.css";
+
+const Header = () => {
+  return (
+    <div className="header">
+      <div>
+        <div className="header-contents container">
+          <h2>Compra a sua comida favorita</h2>
+          <p>
+            Descobre pratos deliciosos feitos com ingredientes frescos e recebe
+            os teus kits favoritos onde quer que estejas, com rapidez e sabor em
+            cada pedido. Do dia a dia às ocasiões especiais, escolhe o teu prato
+            preferido e pede em poucos cliques com entrega rápida e qualidade
+            garantida
+          </p>
+          <button>Ver Menu</button>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Header;
