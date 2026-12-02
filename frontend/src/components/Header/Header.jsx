@@ -5,7 +5,7 @@ const Header = () => {
     <div className="header">
       <div>
         <div className="header-contents container">
-          <h2>Compra a sua comida favorita</h2>
+          <h2>Compra aqui seus kitutes favoritos da banda</h2>
           <p>
             Descobre pratos deliciosos feitos com ingredientes frescos e recebe
             os teus kits favoritos onde quer que estejas, com rapidez e sabor em
