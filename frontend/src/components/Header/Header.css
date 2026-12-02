@@ -26,11 +26,11 @@
 
 .header-contents p {
     color: white;
-    font-size: 1vw;
+    font-size: max(1vw, 14px);
 
 }
 
-.header-contents button {
+.header-contents a {
     border: none;
     color: #747477;
     font-weight: 500;
@@ -38,4 +38,20 @@
     background-color: white;
     font-size: max(1vw, 13px); 
     border-radius: 50px;
+}
+
+@media (max-width: 1100px) {
+    .header {
+        height: auto;
+        background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url('/header_img.png');
+        background-size: cover;
+        background-position: center;
+    }
+
+    .header-contents {
+        position: static;
+        max-width: 100%;
+        padding: 24px;
+        gap: 12px;
+    }
 }

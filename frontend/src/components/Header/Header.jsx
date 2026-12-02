@@ -13,7 +13,7 @@ const Header = () => {
             preferido e pede em poucos cliques com entrega rápida e qualidade
             garantida
           </p>
-          <button>Ver Menu</button>
+          <a href="#explore-menu">Ver Menu</a>
         </div>
       </div>
     </div>
