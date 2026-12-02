@@ -4,7 +4,7 @@ import { menu_list } from "../../assets/assets";
 const ExploreMenu = ({ category, setCategory }) => {
   return (
     <div className="explore-menu" id="explore-menu">
-      <h1>Explora o nosso menu</h1>
+      <h1>Explora o menu da kitutes da Kuenda</h1>
       <p className="explore-menu-text">
         Descobre pratos preparados na hora com ingredientes frescos e sabores
         que conquistam à primeira garfada e sabores autênticos.

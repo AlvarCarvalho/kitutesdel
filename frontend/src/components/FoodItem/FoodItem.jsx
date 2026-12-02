@@ -41,7 +41,7 @@ const FoodItem = ({ id, name, price, description, image }) => {
           <img src={assets.rating_starts} alt="" />
         </div>
         <p className="food-item-desc">{description}</p>
-        <p className="food-item-price">{price} KZ</p>
+        <p className="food-item-price">{price}KZ</p>
       </div>
     </div>
   );
