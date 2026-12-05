@@ -2,7 +2,7 @@ import { assets } from "../../assets/assets"
 import "./Footer.css"
 const Footer = () => {
   return (
-    <div className="footer" id="">
+    <div className="footer" id="footer">
         <div className="footer-content">
             <div className="footer-content-left">
                 <img src={assets.logo} alt="" />

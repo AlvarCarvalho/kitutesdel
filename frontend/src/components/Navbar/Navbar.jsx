@@ -13,10 +13,10 @@ const Navbar = () => {
         <img src={assets.logo} alt="logo" className="logo" />
         {/* menu section */}
         <ul className="navbar-menu">
-        <Link onClick={() => setMenu("inicio")} className={menu === "inicio" ? "active" : ""}>inicio</Link>
-        <a href="#exploreMenu" onClick={() => setMenu("menu")} className={menu === "menu" ? "active" : ""}>menu</a>
-        <a onClick={() => setMenu("mobile-app")} className={menu === "mobile-app" ? "active" : ""}>mobile-app</a>
-        <a onClick={() => setMenu("contacte-nos")} className={menu === "contacte-nos" ? "active" : ""}>contacte-nos</a>
+        <Link to="/" onClick={() => setMenu("inicio")} className={menu === "inicio" ? "active" : ""}>inicio</Link>
+        <a href="#explore-menu" onClick={() => setMenu("menu")} className={menu === "menu" ? "active" : ""}>menu</a>
+        <a href="#app-download" onClick={() => setMenu("mobile-app")} className={menu === "mobile-app" ? "active" : ""}>mobile-app</a>
+        <a href="#footer" onClick={() => setMenu("contacte-nos")} className={menu === "contacte-nos" ? "active" : ""}>contacte-nos</a>
         </ul>
         {/* right section */}
         <div className="navbar-right">
