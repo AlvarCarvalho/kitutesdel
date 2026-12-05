@@ -1,6 +1,7 @@
 import { useState } from "react";
 import "./Navbar.css"
 import { assets } from "../../assets/assets";
+import { Link } from "react-router-dom";
 
 const Navbar = () => {
 
@@ -12,10 +13,10 @@ const Navbar = () => {
         <img src={assets.logo} alt="logo" className="logo" />
         {/* menu section */}
         <ul className="navbar-menu">
-        <li onClick={() => setMenu("inicio")} className={menu === "inicio" ? "active" : ""}>inicio</li>
-        <li onClick={() => setMenu("menu")} className={menu === "menu" ? "active" : ""}>menu</li>
-        <li onClick={() => setMenu("mobile-app")} className={menu === "mobile-app" ? "active" : ""}>mobile-app</li>
-        <li onClick={() => setMenu("contacte-nos")} className={menu === "contacte-nos" ? "active" : ""}>contacte-nos</li>
+        <Link onClick={() => setMenu("inicio")} className={menu === "inicio" ? "active" : ""}>inicio</Link>
+        <a href="#exploreMenu" onClick={() => setMenu("menu")} className={menu === "menu" ? "active" : ""}>menu</a>
+        <a onClick={() => setMenu("mobile-app")} className={menu === "mobile-app" ? "active" : ""}>mobile-app</a>
+        <a onClick={() => setMenu("contacte-nos")} className={menu === "contacte-nos" ? "active" : ""}>contacte-nos</a>
         </ul>
         {/* right section */}
         <div className="navbar-right">

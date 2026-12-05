@@ -5,7 +5,7 @@ const AppDownload = () => {
   return (
     <div className="app-download" id="app-download">
       <p>
-        Para melhor experiência baixe <br />
+        Para melhor experiência faça o download <br />
         Kitutes App
       </p>
       <div className="app-download-platforms">
