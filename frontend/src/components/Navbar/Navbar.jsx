@@ -13,7 +13,7 @@ const Navbar = ({ setShowLogin }) => {
     <div className="navbar">
       {/* logo */}
       <Link to="/">
-        <img src={assets.logo} alt="logo" className="logo" />
+        <img src={assets.kuendakituteslogo} alt="logo" className="logo" />
       </Link>
       {/* menu section */}
       <ul className="navbar-menu">

@@ -5,7 +5,7 @@ const Footer = () => {
     <div className="footer" id="footer">
         <div className="footer-content">
             <div className="footer-content-left">
-                <img src={assets.logo} alt="" />
+                <img className="logo" src={assets.kuendakituteslogo} alt="" />
                 <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Iusto culpa blanditiis itaque commodi, explicabo magnam. Consequuntur fuga enim harum magni, repellat ea repellendus incidunt eius hic accusamus iusto est distinctio.</p>
                 <div className="footer-social-icons">
                     <img src={assets.facebook_icon} alt="" />

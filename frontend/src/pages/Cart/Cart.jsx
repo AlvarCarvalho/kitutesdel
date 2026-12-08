@@ -1,9 +1,13 @@
 import { useContext } from "react";
 import "./Cart.css";
 import { StoreContext } from "../../context/StoreContext";
+import { useNavigate } from "react-router-dom";
 
 function Cart() {
-  const { cartItems, food_list, removeFromCart, getTotalCartAmount } = useContext(StoreContext);
+  
+  const { cartItems, food_list, removeFromCart, getTotalCartAmount } = useContext(StoreContext)
+  const navigate = useNavigate();
+
   return (
     <div className="cart">
       <div className="cart-items">
@@ -46,15 +50,15 @@ function Cart() {
             <hr />
             <div className="cart-total-details">
               <p>Entrega Grátis</p>
-              <p>{2} KZ</p>
+              <p>{getTotalCartAmount()=== 0?0:2} KZ</p>
             </div>
             <hr />
             <div className="cart-total-details">
               <b>Total</b>
-              <b>{getTotalCartAmount() === 0 ? "0" : getTotalCartAmount()+2} Kz</b>
+              <b>{getTotalCartAmount() === 0 ? 0 : getTotalCartAmount()+2} Kz</b>
             </div>
           </div>
-            <button>CONTINUAR PARA VERIFICAR</button>
+            <button onClick={() => navigate("/order")}>CONTINUAR PARA VERIFICAR</button>
         </div>  
           <div className="cart-promocode">
             <div>
