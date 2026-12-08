@@ -2,7 +2,7 @@ import "./Header.css";
 
 const Header = () => {
   return (
-    <div className="header">
+    <div className="header" id="inicio">
       <div>
         <div className="header-contents container">
           <h2>Compra aqui seus kitutes favoritos da banda</h2>
