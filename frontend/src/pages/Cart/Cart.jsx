@@ -3,7 +3,7 @@ import "./Cart.css";
 import { StoreContext } from "../../context/StoreContext";
 
 function Cart() {
-  const { cartItems, food_list, removeFromCart } = useContext(StoreContext);
+  const { cartItems, food_list, removeFromCart, getTotalCartAmount } = useContext(StoreContext);
   return (
     <div className="cart">
       <div className="cart-items">
@@ -34,6 +34,37 @@ function Cart() {
             );
           }
         })}
+      </div>
+      <div className="cart-bottom">
+        <div className="cart-total">
+          <h2>Total do carrinho</h2>
+          <div>
+            <div className="cart-total-details">
+                <p>Subtotal</p>
+                <p>{getTotalCartAmount()} Kz</p>
+            </div>
+            <hr />
+            <div className="cart-total-details">
+              <p>Entrega Grátis</p>
+              <p>{2} KZ</p>
+            </div>
+            <hr />
+            <div className="cart-total-details">
+              <b>Total</b>
+              <b>{getTotalCartAmount() === 0 ? "0" : getTotalCartAmount()+2} Kz</b>
+            </div>
+          </div>
+            <button>CONTINUAR PARA VERIFICAR</button>
+        </div>  
+          <div className="cart-promocode">
+            <div>
+              <p>Se você tem um código de promoção, Coloque aqui</p>
+              <div className="cart-promocode-input">
+                  <input type="text" placeholder="código de promoção"/>
+                  <button>Submeter</button>
+              </div>
+            </div>
+          </div>
       </div>
     </div>
   );
