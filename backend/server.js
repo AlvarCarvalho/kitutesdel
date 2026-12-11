@@ -2,6 +2,7 @@ import express from "express"
 import cors from "cors"
 import { connect } from "mongoose"
 import { connectDB } from "./config/db.js"
+import foodRouter from "./routes/foodRoute.js"
 
 
 
@@ -11,6 +12,9 @@ const port = 4000
 
 // db connection
 connectDB();
+
+// api endpoint for foodRoute
+app.use("/api/food", foodRouter);
 
 // middleware
 app.use(express.json())
