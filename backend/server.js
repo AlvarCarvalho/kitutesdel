@@ -13,12 +13,14 @@ const port = 4000
 // db connection
 connectDB();
 
-// api endpoint for foodRoute
-app.use("/api/food", foodRouter);
-
 // middleware
 app.use(express.json())
 app.use(cors())
+
+// api endpoint for foodRoute
+app.use("/api/food", foodRouter);
+app.use("/images", express.static('uploads'))
+
 
 app.get("/", (req,res) => {
     res.send("API Working, fueee");
